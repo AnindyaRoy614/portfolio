@@ -1,0 +1,214 @@
+*{
+    padding:0;
+    margin:0;
+    font-family: "Roboto", sans-serif;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+html body{
+    overflow-x: hidden;
+}
+.banner{
+    /* padding-top:100px;  */
+    padding-top: clamp(40px, 6vh, 100px);
+   background: linear-gradient(rgba(112, 112, 112, 0.111),rgba(182, 235, 9, 0.441)), url("images/banner.jpg"); 
+    background-size: cover;
+   
+    background-position:center;
+    height:100vh;
+    width:100vw;
+    /* width:100% */
+}
+.logo{
+    /* width: 18px; */
+    width: clamp(70px, 20vw, 90px);
+    height: clamp(75px,4vw,105px);
+    cursor: pointer;
+}
+.navbar {
+    background-color: #000000;
+    position: fixed; /* Make the navbar fixed */
+    top: 0; /* Stick the navbar to the top */
+    left: 0; /* Align it with the left edge */
+    width: 100%;
+    /* padding: 0 20px; */
+    padding: 0 clamp(12px, 3vw, 24px);
+    z-index: 1000; /* Make sure the navbar stays on top of other content */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar ul {
+    list-style: none; /* Remove default list style */
+    display: flex;
+}
+.navbar ul li{
+    /* margin: 0 20px; */
+    margin: 0 clamp(8px, 2.5vw, 20px);
+    position:relative; 
+}
+
+.banner-text{
+    text-align: center;
+    color:white;
+    /* padding-top: 20vh; */
+    padding-top: clamp(80px, 20vh, 160px);
+}
+ .banner-text h1{
+    /* font-size: 80px; */
+    font-size: clamp(32px, 8vw, 80px);
+    font-family: "Dancing Script", cursive;
+    color: #ffffffff;
+}
+.banner-text p{
+    /* font-size: 20px; */
+    font-size: clamp(16px, 3vw, 20px);
+    font-style: italic;
+    font-family: "Dancing Script", cursive;
+     color:#eaeaea ;
+}
+.navbar ul li a{
+    text-decoration: none;
+    color:white;
+}
+.navbar ul li::after{
+    content: '';
+    height: clamp(2px, 0.3vw, 3px);
+    width: 0%;
+    background-color: #009688;
+    position: absolute;
+    left: 0;
+    bottom: clamp(-6px, -1vh, -10px);
+    transition: width 0.5s;
+}
+.navbar ul li:hover::after{
+    width:100%
+}
+.banner-btn{
+    /* background-color: white;  */
+  margin: 70px;
+    text-align: center;
+    
+}
+.banner-btn a{
+    background-color: rgb(58, 58, 255);
+    text-align: center;
+    width: 150px;
+    text-decoration: none;
+    display:inline-block;
+    margin:10px;
+    padding: 12px;
+    color: white;
+    border: 0.5px solid white;
+    transition: background-color 1s;
+}
+.banner-btn a:hover{
+    background-color: white;
+    color:black;
+}
+.profile-cards {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 60px 0;
+    background-color:#fbff0718;
+    flex-wrap:wrap;
+}
+
+.card {
+    width: 300px;
+    background: rgb(0, 0, 0);
+    border-radius: 14px;
+     border: 5px solid #d4af37; 
+    padding: 25px 20px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #d4af37;
+}
+
+.card p {
+    font-size: 15px;
+    color:#d4af37;
+    line-height: 1.6;
+    margin: 0 10px;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 28px rgba(0, 0, 0, 0.2);
+}
+.contact-section {
+    background: #ffe600;  /* Bright yellow background */
+    padding: 70px 0;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 32px;
+    color: #000;  /* Black text for contrast */
+    margin-bottom: 10px;
+}
+
+.contact-section p {
+    color: #000;
+    font-size: 16px;
+    margin-bottom: 40px;
+}
+
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-card {
+    width: 160px;
+    padding: 20px 15px;
+   
+    border-radius: 14px;
+    text-align: center;
+    text-decoration: none;
+    color: #120f05;
+    transition: 0.3s ease;
+}
+
+.contact-card img {
+    width: 60px;
+    margin-bottom: 10px;
+}
+
+.contact-card span {
+    display: block;
+    font-size: 16px;
+    margin-top: 5px;
+}
+.contact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+}
+
+.footer {
+    background: #000;
+    padding: 20px 0;
+    text-align: center;
+    border-top: 2px solid #d4af37;
+}
+
+.footer p {
+    color: white;
+    font-size: 14px;
+}
